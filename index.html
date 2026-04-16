@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Bangaram!</title>
+    <style>
+        body { font-family: 'Arial', sans-serif; text-align: center; background: #fff0f5; padding: 20px; }
+        .container { max-width: 600px; margin: auto; }
+        button { padding: 15px 30px; font-size: 18px; cursor: pointer; background: #ff4d6d; color: white; border: none; border-radius: 25px; margin: 10px; }
+        .section { display: none; margin-top: 20px; padding: 20px; border: 1px solid #ddd; background: white; border-radius: 15px; }
+        img { width: 150px; height: 150px; object-fit: cover; border-radius: 10px; margin: 5px; }
+        h1 { color: #ff4d6d; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Welcome, Bangaram! 💖</h1>
+    <button onclick="showSection('section1')">1) Our 1st Meet</button>
+    <button onclick="showSection('section2')">2) Our Sweet Memories</button>
+    <button onclick="showSection('section3')">3) Our Best Photos</button>
+    <button onclick="showSection('section4')">4) Click here for surprise!</button>
+
+    <div id="section1" class="section">
+        <h3>Our First Meeting</h3>
+        <img src="C:\Users\yarra\OneDrive\Desktop\oppo f19\AdobeLightroom\WhatsApp Image 2026-04-16 at 13.25.50 (1).jpeg" alt="Meet 1">
+        <img src="C:\Users\yarra\OneDrive\Desktop\oppo f19\AdobeLightroom\WhatsApp Image 2026-04-16 at 13.25.50.jpeg" alt="Meet 2">
+        <p>Where it all began... the start of my favorite journey.</p>
+    </div>
+
+    <div id="section2" class="section">
+        <h3>Our Sweet Memories</h3>
+        <img src="C:\Users\yarra\OneDrive\Desktop\oppo f19\AdobeLightroom\WhatsApp Image 2026-04-16 at 13.27.05.jpeg" alt="Outing 1">
+        <img src="C:\Users\yarra\OneDrive\Desktop\oppo f19\AdobeLightroom\WhatsApp Image 2026-04-16 at 13.40.57.jpeg" alt="Outing 2">
+        <p>Just a few of the many beautiful moments we've shared.</p>
+    </div>
+
+    <div id="section3" class="section">
+        <h3>Our Best Photos</h3>
+        <img src="C:\Users\yarra\OneDrive\Desktop\oppo f19\AdobeLightroom\WhatsApp Image 2026-04-16 at 13.27.27.jpeg" alt="Pic 1">
+        <img src="C:\Users\yarra\OneDrive\Desktop\oppo f19\AdobeLightroom\WhatsApp Image 2026-04-16 at 13.27.27 (1).jpeg" alt="Pic 2">
+        <img src="C:\Users\yarra\OneDrive\Desktop\oppo f19\AdobeLightroom\WhatsApp Image 2026-04-16 at 13.27.06.jpeg" alt="Pic 3">
+        <p>Warning: We are way too cute in this one.</p>
+    </div>
+
+    <div id="section4" class="section">
+        <h3>Happy Birthday, Bangaram! 🎉</h3>
+        <p style="font-size: 20px; font-weight: bold;">
+            Before you, my life was just days passing by.
+            To the person who makes my world brighter every single day: 
+            May your birthday be as beautiful and radiant as your heart. 
+            I luv uhh more than words can express!
+              "  luv uhh pottidhana 😁"
+        </p>
+    </div>
+</div>
+
+<script>
+    function showSection(id) {
+        document.querySelectorAll('.section').forEach(s => s.style.display = 'none');
+        document.getElementById(id).style.display = 'block';
+    }
+</script>
+
+</body>
+</html>
